@@ -2,13 +2,13 @@ import { initializeApp } from 'firebase/app';
 import { getFirestore, collection, getDocs } from 'firebase/firestore';
 
 const firebaseConfig = {
-  apiKey: 'AIzaSyAinTROq8ttJWVhQdxR6pf_cSik13dXuMs',
-  authDomain: 'cafe-265bd.firebaseapp.com',
-  databaseURL: 'https://cafe-265bd-default-rtdb.firebaseio.com',
-  projectId: 'cafe-265bd',
-  storageBucket: 'cafe-265bd.firebasestorage.app',
-  messagingSenderId: '396904698649',
-  appId: '1:396904698649:web:dacc483343354438e5ab88',
+  apiKey: "AIzaSyAinTROq8ttJWVhQdxR6pf_cSik13dXuMs",
+  authDomain: "cafe-265bd.firebaseapp.com",
+  databaseURL: "https://cafe-265bd-default-rtdb.firebaseio.com",
+  projectId: "cafe-265bd",
+  storageBucket: "cafe-265bd.firebasestorage.app",
+  messagingSenderId: "396904698649",
+  appId: "1:396904698649:web:dacc483343354438e5ab88",
 };
 
 const app = initializeApp(firebaseConfig);
