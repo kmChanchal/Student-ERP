@@ -10,7 +10,6 @@ import {
   Activity, Megaphone, LifeBuoy, Sliders, Globe, Lock, Mail, MessageSquare,
   Key, Database, Smartphone, HardDrive
 } from 'lucide-react';
-
 const superAdminNav = [
   {
     title: 'PLATFORM',
